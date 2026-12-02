@@ -1,0 +1,22 @@
+{
+  "name": "ai-html-hwpx-workflow",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "description": "HTML 공문서형 보고서 → HWPX(rhwp) 제작 워크플로우",
+  "scripts": {
+    "build": "node scripts/build_report.mjs",
+    "qa": "node scripts/qa_report.mjs",
+    "hwpx": "node scripts/html_to_hwpx.mjs",
+    "verify": "node scripts/verify_hwpx.mjs",
+    "check": "node scripts/test_rhwp.mjs output/rhwp_check.hwpx",
+    "all": "npm run build && npm run qa && npm run hwpx && npm run verify && npm run match",
+    "match": "node scripts/match_formats.mjs"
+  },
+  "dependencies": {
+    "@rhwp/core": "0.9.1",
+    "fflate": "^0.8.2",
+    "playwright-core": "^1.50.0"
+  }
+}

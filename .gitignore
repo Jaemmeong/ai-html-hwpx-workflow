@@ -1,0 +1,16 @@
+# 의존성·환경
+node_modules/
+.venv/
+tools/
+.DS_Store
+
+# 외부에서 받은 자료(원 저장소 라이선스를 따름, skills/SKILLS_CATALOG.md 참고)
+skills/collected/
+reference/
+
+# 원자료·산출물 (내 문서 내용은 저장소에 올리지 않음)
+work/
+output/
+qa/
+*.hwpx
+!docs/**/*.hwpx
